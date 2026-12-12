@@ -39,3 +39,17 @@ body {
 button {
   cursor: pointer;
 }
+
+.swiper-pagination-bullet {
+  --swiper-pagination-color: #ffffff;
+  width: 8px !important;
+  opacity: 0.5;
+  transition: all 0.3s ease;
+}
+
+.swiper-pagination-bullet-active {
+  background-color: var(--background) !important;
+  width: 28px !important;
+  border-radius: 5px !important;
+  opacity: 1;
+}
