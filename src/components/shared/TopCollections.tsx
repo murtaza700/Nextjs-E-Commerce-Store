@@ -1,15 +1,23 @@
+import { Suspense } from "react";
 import TopCollectionCardSlider from "./TopCollectionCardSlider";
 
 const TopCollections = () => {
   return (
-    <>
-      <div className="flex items-center justify-center gap-5 my-5 mx-10">
-        <span className="h-px flex-1 bg-black/30"></span>
-        <h3 className="text-[19px] font-sans">TOP COLLECTIONS</h3>
-        <span className="h-px flex-1 bg-black/30"></span>
+    <section className="my-8">
+      <div className="mx-5 my-6 flex items-center justify-center gap-5 sm:mx-10">
+        <span className="h-px flex-1 bg-black/30" />
+
+        <h2 className="whitespace-nowrap font-sans text-lg font-medium tracking-wider sm:text-xl">
+          TOP COLLECTIONS
+        </h2>
+
+        <span className="h-px flex-1 bg-black/30" />
       </div>
-      <TopCollectionCardSlider />
-    </>
+
+      <Suspense fallback={<div className="min-h-75" />}>
+        <TopCollectionCardSlider />
+      </Suspense>
+    </section>
   );
 };
 
