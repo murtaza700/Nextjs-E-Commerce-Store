@@ -1,4 +1,5 @@
 import HeroSlider from "@/components/shared/HeroSlider";
+import TopCollections from "@/components/shared/TopCollections";
 import { Suspense } from "react";
 
 const page = () => {
@@ -11,6 +12,7 @@ const page = () => {
       >
         <HeroSlider />
       </Suspense>
+      <TopCollections />
     </main>
   );
 };
