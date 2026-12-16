@@ -47,13 +47,13 @@ const HeroSlider = () => {
       </Swiper>
       <button
         type="button"
-        className="hero-prev absolute top-1/2 left-5 z-10 -translate-y-1/2 shadow-md transition bg-white hover:bg-black hover:text-white size-10 rounded-full flex items-center justify-center"
+        className="hero-prev hidden absolute top-1/2 left-5 z-10 -translate-y-1/2 shadow-md transition bg-white hover:bg-black hover:text-white size-10 rounded-full sm:flex items-center justify-center"
       >
         <ChevronLeft size={22} />
       </button>
       <button
         type="button"
-        className="hero-next absolute right-5 top-1/2 -translate-y-1/2 size-10 rounded-full flex items-center justify-center bg-white hover:bg-black transition hover:text-white shadow-md z-10"
+        className="hero-next hidden sm:flex absolute right-5 top-1/2 -translate-y-1/2 size-10 rounded-full  items-center justify-center bg-white hover:bg-black transition hover:text-white shadow-md z-10"
       >
         <ChevronRight size={22} />
       </button>
