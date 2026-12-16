@@ -2,7 +2,7 @@
 
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Pagination, Navigation } from "swiper/modules";
-import { ChevronLeft, ChevronRight } from "lucide-react";
+// import { ChevronLeft, ChevronRight } from "lucide-react";
 
 import TopCollectionsSliderCard, {
   ITopCollectionSlider,
@@ -63,6 +63,55 @@ const TopCollectionCardSlider = () => {
       image: "/top_collection_slider_images/7.webp",
       link: "/",
     },
+    {
+      id: 8,
+      categoryName: "VOLARA",
+      alt: "VOLARA Collection",
+      image: "/top_collection_slider_images/1.webp",
+      link: "/",
+    },
+    {
+      id: 9,
+      categoryName: "NUVELLE",
+      alt: "NUVELLE Collection",
+      image: "/top_collection_slider_images/2.webp",
+      link: "/",
+    },
+    {
+      id: 10,
+      categoryName: "Hooded",
+      alt: "Hooded Collection",
+      image: "/top_collection_slider_images/3.webp",
+      link: "/",
+    },
+    {
+      id: 11,
+      categoryName: "Aurelle",
+      alt: "Aurelle Collection",
+      image: "/top_collection_slider_images/4.webp",
+      link: "/",
+    },
+    {
+      id: 12,
+      categoryName: "SAKINAH",
+      alt: "SAKINAH Collection",
+      image: "/top_collection_slider_images/5.webp",
+      link: "/",
+    },
+    {
+      id: 13,
+      categoryName: "SAFA",
+      alt: "SAFA Collection",
+      image: "/top_collection_slider_images/6.webp",
+      link: "/",
+    },
+    {
+      id: 14,
+      categoryName: "雅 (Yă)",
+      alt: "雅 (Yă) Collection",
+      image: "/top_collection_slider_images/7.webp",
+      link: "/",
+    },
   ];
 
   return (
@@ -83,9 +132,9 @@ const TopCollectionCardSlider = () => {
             }}
             spaceBetween={20}
             breakpoints={{
-              320: { slidesPerView: 1, spaceBetween: 16 },
-              640: { slidesPerView: 2, spaceBetween: 20 },
-              1024: { slidesPerView: 4, spaceBetween: 24 },
+              320: { slidesPerView: 5, spaceBetween: 40 },
+              640: { slidesPerView: 7, spaceBetween: 20 },
+              1024: { slidesPerView: 7, spaceBetween: 50 },
             }}
           >
             {slidersData.map((slide) => (
@@ -95,7 +144,7 @@ const TopCollectionCardSlider = () => {
             ))}
           </Swiper>
 
-          <button
+          {/* <button
             type="button"
             className="custom-prev absolute left-3 top-1/2 z-20 flex size-10 -translate-y-1/2 items-center justify-center rounded-full bg-white shadow-md transition hover:bg-black hover:text-white"
             aria-label="Previous slide"
@@ -109,7 +158,7 @@ const TopCollectionCardSlider = () => {
             aria-label="Next slide"
           >
             <ChevronRight size={22} />
-          </button>
+          </button> */}
         </>
       ) : (
         "No Slider To Show..."
