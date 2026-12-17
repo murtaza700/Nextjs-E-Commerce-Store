@@ -18,7 +18,7 @@ const CategoryWiseCard = ({ product }: ICategoryWiseCardProps) => {
   return (
     <Link
       href={`/products/${product.id}`}
-      className="group relative block w-75 sm:w-80 md:w-70 lg:w-80"
+      className="group relative block w-50 sm:w-80 md:w-70 lg:w-80"
     >
       <div className="relative aspect-3/4 overflow-hidden rounded-lg bg-neutral-100 border border-black/10">
         <Image
@@ -38,7 +38,7 @@ const CategoryWiseCard = ({ product }: ICategoryWiseCardProps) => {
             fill
           />
         )}
-        <div className="absolute flex items-center justify-center left-1/2 -bottom-15 group-hover:bottom-0 transition-all duration-500 z-10 -translate-x-1/2 bg-white/95 px-2 py-2 w-full">
+        <div className="absolute flex items-center justify-center left-1/2 -bottom-15 group-hover:bottom-0 transition-all duration-500 z-10 -translate-x-1/2 bg-white/95 px-2 py-2 w-full opacity-0 group-hover:opacity-100">
           <p className="rounded-full border-black/20 flex items-center justify-center border text-[11px] text-center font-medium py-1 px-5">
             {product.description}
           </p>

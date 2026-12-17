@@ -48,6 +48,46 @@ const page = () => {
       image: "/VOLARA_category_slider_images/VOL-BAL-OLV_1.webp",
       hoverImage: "/VOLARA_category_slider_images/VOL-BAL-OLV_2.webp",
     },
+    {
+      id: 6,
+      description: "Deep Plum | One Size | Premium Cvy Fabric",
+      price: "5,500.00",
+      name: "VOL-BAL-DP",
+      hoverImage: "/VOLARA_category_slider_images/VOL-BAL-DP_2.webp",
+      image: "/VOLARA_category_slider_images/VOL-BAL-DP_1.webp",
+    },
+    {
+      id: 7,
+      image: "/VOLARA_category_slider_images/VOL-BAL-RST_1.webp",
+      hoverImage: "/VOLARA_category_slider_images/VOL-BAL-RST_2.webp",
+      description: "Rust | One Size | Premium Cvy Fabric",
+      name: "VOL-BAL-RST",
+      price: "5,500.00",
+    },
+    {
+      id: 8,
+      description: "Rust | One Size | Premium Cvy Fabric",
+      name: "VOL-BAL-MSG",
+      price: "5,500.00",
+      hoverImage: "/VOLARA_category_slider_images/VOL-BAL-MSG_2.webp",
+      image: "/VOLARA_category_slider_images/VOL-BAL-MSG_1.webp",
+    },
+    {
+      id: 9,
+      description: "Rust | One Size | Premium Cvy Fabric",
+      price: "5,500.00",
+      name: "VOL-BAL-SG",
+      hoverImage: "/VOLARA_category_slider_images/VOL-BAL-SG_2.webp",
+      image: "/VOLARA_category_slider_images/VOL-BAL-SG_1.webp",
+    },
+    {
+      id: 10,
+      name: "VOL-BAL-OLV",
+      price: "5,500.00",
+      description: "Rust | One Size | Premium Cvy Fabric",
+      image: "/VOLARA_category_slider_images/VOL-BAL-OLV_1.webp",
+      hoverImage: "/VOLARA_category_slider_images/VOL-BAL-OLV_2.webp",
+    },
   ];
   return (
     <main>

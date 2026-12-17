@@ -53,3 +53,16 @@ button {
   border-radius: 5px !important;
   opacity: 1;
 }
+
+@media (max-width: 639px) {
+  .category-coverflow .swiper-slide {
+    opacity: 0.85;
+    transition: all transform 500ms ease;
+  }
+
+  .category-coverflow .swiper-slide-active {
+    opacity: 1;
+    transform: scale(1.08) !important;
+    z-index: 2;
+  }
+}
